@@ -1,0 +1,31 @@
+User
+user_id(PK)
+
+Course
+course_id(PK)
+instructor_id(FK)
+category_id(FK)
+
+Category
+category_id(PK)
+
+Instructor
+user_id(PK, FK)
+
+Lesson
+lesson_id(PK)
+course_id(FK)
+
+Quiz
+quiz_id(PK)
+user_id(FK)
+lesson_id(FK)
+
+Result
+result_id(PK)
+quiz_id(FK)
+user_id(FK)
+
+Course - User => Enrollment
+user_id (PK FK)
+course_id (PK FK)
